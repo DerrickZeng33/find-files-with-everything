@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find Files with Everything"
+  short_description: "Fast, token-conscious Windows file discovery"
+  default_prompt: "Use $find-files-with-everything to locate files across this Windows computer with minimal output."

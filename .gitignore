@@ -1,0 +1,33 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.credentials
+*.key
+*.kdbx
+*.p12
+*.pem
+*.pfx
+credentials.*
+secrets.*
+
+# Caches and generated files
+.cache/
+.pytest_cache/
+__pycache__/
+node_modules/
+tmp/
+temp/
+*.bak
+*.log
+*.pyc
+*.tmp
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Desktop.ini
+Thumbs.db
+*.swp
+*.swo
