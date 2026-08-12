@@ -1,6 +1,6 @@
-# Find Files with Everything
+# Find Files with Everything CLI
 
-![Find Files with Everything social preview](.github/social-preview.png)
+![Find Files with Everything CLI social preview](.github/social-preview.png)
 
 Give Codex, Claude Code, and compatible AI agents fast, token-conscious Windows file discovery through the [Everything Command-line Interface (ES)](https://github.com/voidtools/ES).
 
@@ -34,7 +34,7 @@ The skill has been tested locally with Codex, Windows PowerShell 5.1, and PowerS
 Install globally with the open [`skills` CLI](https://github.com/vercel-labs/skills) and choose the supported agent or agents when prompted:
 
 ```powershell
-npx skills add DerrickZeng33/find-files-with-everything --skill find-files-with-everything -g
+npx skills add DerrickZeng33/find-files-with-everything-cli --skill find-files-with-everything -g
 ```
 
 Everything and ES are separate prerequisites and are not included in this repository.
