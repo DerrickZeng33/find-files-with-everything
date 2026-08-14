@@ -4,6 +4,12 @@
 
 Give Codex, Claude Code, and compatible AI agents fast, token-conscious Windows file discovery through the [Everything Command-line Interface (ES)](https://github.com/voidtools/ES).
 
+## Demo
+
+[![Find Files with Everything CLI demonstration](.github/demo.gif)](https://github.com/DerrickZeng33/find-files-with-everything-cli/releases/download/v1.0.0/find-files-with-everything-cli-demo.mp4)
+
+Click the animation to watch the full 45-second demonstration.
+
 The skill does not force every search through Everything. It routes each request to the cheapest suitable tool:
 
 | Search situation | Preferred tool |
