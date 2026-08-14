@@ -43,6 +43,8 @@ Install globally with the open [`skills` CLI](https://github.com/vercel-labs/ski
 npx skills add DerrickZeng33/find-files-with-everything-cli --skill find-files-with-everything -g
 ```
 
+Browse the skill on [skills.sh](https://www.skills.sh/derrickzeng33/find-files-with-everything-cli/find-files-with-everything).
+
 Everything and ES are separate prerequisites and are not included in this repository.
 
 ## Controlled benchmark
